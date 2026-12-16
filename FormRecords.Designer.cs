@@ -41,7 +41,7 @@ namespace ИГРА
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             Name = "FormRecords";
-            Text = "Защита базы — рекорды";
+            Text = "Симулятор Специальной операции — рекорды";
             ResumeLayout(false);
             PerformLayout();
         }

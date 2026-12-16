@@ -54,7 +54,7 @@ namespace ИГРА
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             Name = "FormResult";
-            Text = "Защита базы — результат";
+            Text = "Симулятор Специальной операции — результат";
             ResumeLayout(false);
             PerformLayout();
         }

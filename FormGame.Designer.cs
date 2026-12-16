@@ -43,7 +43,7 @@ namespace ИГРА
             lblHint.Location = new Point(20, 65);
             lblHint.Name = "lblHint";
             lblHint.Size = new Size(760, 30);
-            lblHint.Text = "Кликайте по врагу левой кнопкой мыши. Защитите базу 45 секунд.";
+            lblHint.Text = "Кликайте по UA левой кнопкой мыши. Защитите базу 45 секунд.";
             pnlArena.Location = new Point(20, 110);
             pnlArena.Name = "pnlArena";
             pnlArena.Size = new Size(540, 280);
@@ -58,7 +58,7 @@ namespace ИГРА
             btnEnemy.Location = new Point(445, 100);
             btnEnemy.Name = "btnEnemy";
             btnEnemy.Size = new Size(80, 65);
-            btnEnemy.Text = "Враг\nHP: 2";
+            btnEnemy.Text = "UA\nHP: 2";
             btnEnemy.BackColor = Color.Tomato;
             btnEnemy.UseVisualStyleBackColor = false;
             btnEnemy.TabStop = false;
@@ -79,7 +79,7 @@ namespace ИГРА
             lblBonus.Location = new Point(585, 290);
             lblBonus.Name = "lblBonus";
             lblBonus.Size = new Size(190, 100);
-            lblBonus.Text = "Золотой враг:\n20 очков и монет.\nОбычный: 10.";
+            lblBonus.Text = "Золотой UA:\n20 очков и монет.\nОбычный: 10.";
             btnMenu.Location = new Point(20, 405);
             btnMenu.Name = "btnMenu";
             btnMenu.Size = new Size(200, 35);
@@ -105,7 +105,7 @@ namespace ИГРА
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             Name = "FormGame";
-            Text = "Защита базы";
+            Text = "Симулятор Специальной операции";
             FormClosing += FormGame_FormClosing;
             moveTimer.Tick += moveTimer_Tick;
             clockTimer.Interval = 1000;

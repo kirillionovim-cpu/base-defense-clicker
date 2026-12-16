@@ -22,11 +22,11 @@ namespace ИГРА
             btnRecords = new Button();
             btnExit = new Button();
             SuspendLayout();
-            lblTitle.Location = new Point(35, 25);
+            lblTitle.Location = new Point(35, 15);
             lblTitle.Name = "lblTitle";
-            lblTitle.Size = new Size(370, 45);
-            lblTitle.Text = "ЗАЩИТА БАЗЫ";
-            lblTitle.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            lblTitle.Size = new Size(370, 65);
+            lblTitle.Text = "Симулятор\nСпециальной операции";
+            lblTitle.Font = new Font("Segoe UI", 15F, FontStyle.Bold);
             lblTitle.TextAlign = ContentAlignment.MiddleCenter;
             lblName.Location = new Point(55, 90);
             lblName.Name = "lblName";
@@ -50,7 +50,7 @@ namespace ИГРА
             btnPlay.Location = new Point(55, 245);
             btnPlay.Name = "btnPlay";
             btnPlay.Size = new Size(330, 40);
-            btnPlay.Text = "Играть";
+            btnPlay.Text = "Начать";
             btnPlay.Click += btnPlay_Click;
             btnPlay.TabIndex = 2;
             btnRules.Location = new Point(55, 295);
@@ -88,7 +88,7 @@ namespace ИГРА
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             Name = "FormMenu";
-            Text = "Защита базы — меню";
+            Text = "Симулятор Специальной операции — меню";
             ResumeLayout(false);
             PerformLayout();
         }

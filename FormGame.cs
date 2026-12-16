@@ -23,7 +23,7 @@
             playerName = name;
             difficulty = level;
             menu = mainMenu;
-            Text = "Защита базы — " + playerName + " — " + difficulty;
+            Text = "Симулятор Специальной операции — " + playerName + " — " + difficulty;
             StartGame();
         }
 
@@ -67,7 +67,7 @@
             btnEnemy.Location = new Point(
                 pnlArena.ClientSize.Width - btnEnemy.Width - 10,
                 random.Next(20, pnlArena.ClientSize.Height - btnEnemy.Height - 20));
-            btnEnemy.Text = "Враг\nHP: " + enemyHealth;
+            btnEnemy.Text = "UA\nHP: " + enemyHealth;
         }
 
         private void MoveObjects()
@@ -117,7 +117,7 @@
                 SpawnEnemy();
             }
             else
-                btnEnemy.Text = "Враг\nHP: " + enemyHealth;
+                btnEnemy.Text = "UA\nHP: " + enemyHealth;
             UpdateStats();
         }
 
